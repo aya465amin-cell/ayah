@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form+table</title>
+    <style>
+        body{
+            background-color: #aadfff;
+        }
+       .submet{
+           background-color:#c158e4;
+       }
+       .clear{
+           background-color:#c158e4;
+       }
+       .clear,.submet{
+           border:0;
+           border-radius: 7px;
+           
+       }
+    </style>
+</head>
+<body>
+    <h1 dir="rtl">ادخال البيانات </h1>
+    <hr>
+<table dir="rtl" width="100%" height="100%">
+<tr ><td>الاسم :</td><td><input type="text" name=""  placeholder="ادخل الاسم"></td></tr>
+<tr><td> كلمة المرور :</td><td><input type="password" placeholder="ادخل كلمة المرور"></td></tr>
+<tr><td>الجنس</td><td><input type="radio" name="a"  value="">ذكر 
+    <input type="radio" name="a"  value="">انثى <br>
+</td></tr>
+<tr><td>المؤهل</td><td><select >
+    <option > ...اختر المؤهل ... </option>
+    <option >ثانوية عامة </option>
+    <option >دبلوم</option>
+    <option >بكالاريوس</option>
+    </select></td></tr>
+    <tr><td>الهوايات</td><td>    <input type="checkbox">القراءة
+        <input type="checkbox">الالعاب
+        <input type="checkbox"> البرمجة</td></tr>
+        <tr><td>الملاحظات</td><td><textarea type="notes" rows="4" placeholder="اكتب ملاحظاتك هنا..."></textarea><br>
+        </td></tr>
+<tr><td rowspan="1"></td><td><button type="submit" class="submet">إرسال النموذج</button>
+<button type="reset" class="clear">مسح النموذج </button>
+</td></tr>
+    </table>
+</body>
+</html>
